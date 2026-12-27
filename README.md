@@ -70,3 +70,5 @@ Look for the lines with `CaloriesEditor` in `vise.log`.
 ## Credits and license
 
 MIT, see [LICENSE](LICENSE). The record search and the menu table come from [VISE](https://github.com/letilav0/VISE), and the record layout from [Kerosene](https://github.com/ACDevkit/Kerosene), both MIT: see [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt), which must stay with the code. The calorie thresholds were documented by [Heavy Weight](https://github.com/sweetbellly/heavy-weight-kerosene); none of its code is used.
+
+portwatch-verify-ygxegh1rmbh0
